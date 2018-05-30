@@ -1,10 +1,10 @@
-Welcome to the Audify wiki!
+## Welcome to the Audify wiki!
 
-#Audify Proposal
+### Audify Proposal
 
-+[MVP List](mvp-list)
-+[Schema](schema)
-+[Routes](routes)
-+[Sample State](sample-state)
-+[Component Hierarchy](component-hierarchy)
-+[Wireframes](wireframes)
+* [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
+* [MVP List](mvp-list)
+* [Schema](schema)
+* [Routes](routes)
+* [Sample State](sample-state)
+
