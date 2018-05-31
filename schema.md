@@ -56,6 +56,41 @@
 |playlist_id|integer|Foreign Key, not null|
 |song_id|integer|Foreign Key, not null|
 
+### Playlist Followers
+***
+| **Column Name** | **Data Type** | **Details** |
+|:---:|:---:|:---:|
+|id|integer|Primary Key, not null|
+|playlist_id|integer|Foreign Key, not null|
+|user_id|integer|Foreign Key, not null|
+
+### Added Music
+***
+| **Column Name** | **Data Type** | **Details** |
+|:---:|:---:|:---:|
+|id|integer|Primary Key, not null|
+|user_id|integer|Foreign Key, not null|
+|song_id|integer|Foreign Key, not null|
+
+### Genres
+***
+| **Column Name** | **Data Type** | **Details** |
+|:---:|:---:|:---:|
+|id|integer|Primary Key, not null|
+|name|string|not null, indexed|
+
+### User Following
+***
+| **Column Name** | **Data Type** | **Details** |
+|:---:|:---:|:---:|
+|id|integer|Primary Key, not null|
+|title|string|not null, indexed|
+|artist_id|integer|Foreign Key, not null|
+|album_id|integer|Foreign Key, not null|
+|duration|integer|not null|
+|year|integer|not null|
+|genre_id|integer|Foreign Key, not null|
+
 
 
 
