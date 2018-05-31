@@ -3,8 +3,8 @@
 ### Audify Proposal
 
 * [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
-* [MVP List](mvp-list)
 * [Schema](schema)
+* [MVP List](mvp-list)
 * [Routes](routes)
 * [Sample State](sample-state)
 
