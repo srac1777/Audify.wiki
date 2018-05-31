@@ -13,13 +13,13 @@
 
 
 ### Dashboard
-![](https://github.com/srac1777/Audify/blob/master/wireframes/dashboard.png)
+![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/dashboard.png)
 
 ### My Library (Songs View)
-![](https://github.com/srac1777/Audify/blob/master/wireframes/songs%20index.png)
+![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/songs%20index.png)
 
 ### Search
-![](https://github.com/srac1777/Audify/blob/master/wireframes/search.png)
+![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/search.png)
 
 ### Playlists
-![](https://github.com/srac1777/Audify/blob/master/wireframes/playlist.png)
+![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/playlist.png)
