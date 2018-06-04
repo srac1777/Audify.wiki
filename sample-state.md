@@ -1,8 +1,8 @@
 ## Audify Sample State
 
 
-{
-entities: {
+    {
+        entities: {
 
       users: {
          1: {
@@ -40,8 +40,8 @@ entities: {
       },
       errors: {
          login: ["Incorrect username/password combination"]
-   },
-      session: { id: 1 }
-
-   }
-}
+       },
+           session: { id: 1 }
+    
+       }
+    }
