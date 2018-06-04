@@ -15,7 +15,6 @@
 |:---:|:---:|:---:|
 |id|integer|Primary Key, not null|
 |title|string|not null, indexed|
-|artist_id|integer|Foreign Key, not null|
 |album_id|integer|Foreign Key, not null|
 |song_url|string|not null|
 |duration|integer|not null|
