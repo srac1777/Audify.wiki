@@ -10,9 +10,9 @@
 + `/collection/artists` - saved song's artists
 + `/collection/albums` - saved song's albums
 + `/collection/playlists/new` - create a playlist
-+ `collection/playlists/:playlistId` - playlist show
-+ `collection/artists/:artistId` - artist show
-+ `collection/albums/:albumId` - album show
++ `collection/playlists/:playlist_id` - playlist show
++ `collection/artists/:artist_id` - artist show
++ `collection/albums/:album_id` - album show
 + `/search` - search
 
 ---
@@ -31,16 +31,16 @@
 
 ### `playlists`
 + `GET /api/playlists` - all playlists
-+ `GET /api/playlists/:id` - playlist show
++ `GET /api/playlists/:playlist_id` - playlist show
 + `POST /api/playlists` - creates a playlist
-+ `PATCH /api/playlists/:id` - edit a playlist
-+ `DELETE /api/playlists/:id` - remove a playlist
++ `PATCH /api/playlists/:playlist_id` - edit a playlist
++ `DELETE /api/playlists/:playlist_id` - remove a playlist
 
 ### `artists`
-+ `GET /api/artists/:id` - artist show
++ `GET /api/artists/:artist_id` - artist show
 
 ### `albums`
-+ `GET /api/albums/:id` - album show
++ `GET /api/albums/:album_id` - album show
 
 ### `followed playlists`
-+ `GET /api/fplaylists/` - all followed playlists
++ `GET /api/followed_playlists/` - all user followed playlists
