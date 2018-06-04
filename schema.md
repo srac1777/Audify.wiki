@@ -80,12 +80,12 @@
 |id|integer|Primary Key, not null|
 |name|string|not null, indexed|
 
-### User Following
+### Playlist Following
 ***
 | **Column Name** | **Data Type** | **Details** |
 |:---:|:---:|:---:|
 |id|integer|Primary Key, not null|
-|user_id|integer|Foreign Key, not null|
+|playlist_id|integer|Foreign Key, not null|
 |followed_user_id|integer|Foreign Key, not null|
 
 
