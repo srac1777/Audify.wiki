@@ -51,30 +51,30 @@
                 playlist_id: 1,
                 user_id: 5
             }
-        },
-
-
-        errors: {
-            login: ["Incorrect username/password combination"]
-        },
-
-        session: {
-            current_user: {
-                id: 7,
-                username: AlphaUser,
-                img_url: "path",
-                followed_playlists_ids= [1,2,3]
-            }
-        },
-
-        now_playing: {
-            id: 1 //song_id,
-            name: "Song Title",
-            duration= 400, //calculated?
-            artist_id: 2,
-            img_url: "path", //album_art
-            status= [paused, playing]
         }
+    },
+
+
+    errors: {
+        login: ["Incorrect username/password combination"]
+    },
+
+    session: {
+        current_user: {
+            id: 7,
+            username: AlphaUser,
+            img_url: "path",
+            followed_playlists_ids= [1,2,3]
+        }
+    },
+
+    now_playing: {
+        id: 1 //song_id,
+        name: "Song Title",
+        duration= 400, //calculated?
+        artist_id: 2,
+        img_url: "path", //album_art
+        status= [paused, playing]
     }
 }
 ```
