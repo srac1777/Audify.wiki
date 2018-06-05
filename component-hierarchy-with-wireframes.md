@@ -14,22 +14,27 @@
 
 ### Splash Screen
 * `/`
+* Link to `/signup` and `/login`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/Splash.png)
 
 ### Login
 * `/login`
+*  `SessionContainer` + `SessionForm`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/login.png)
 
 ### Sign Up
 * `/signup`
+*  `SessionContainer` + `SessionForm`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/signup.png)
 
 ### Playlists
 * `/collection/playlists`
+* `PlaylistsContainer` + `FollowedPlaylistsContainer` + `PlaylistsComponent`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/playlists.png)
 
 ### Artists
 * `/collection/artists`
+* `ArtistsIndexContainer` + `ArtistIndex` + `ArtistIndexItem`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/artists.png)
 
 ### Albums
@@ -50,14 +55,19 @@
 
 ### Player
 * Common for all screens
+* `NowPlayingComponent`
+  * Song `name` + `artist` name + `ProgressBarComponent`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/Player.png)
 
 ### Search
 * `/search`
+* `SearchbarContainer` + `Searchbar` + `SearchResults`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/search.png)
 
 ### Browse
 * `/browse`
+* Presents list of all songs that a user can add to their collection/library
+  * `SongsIndexContainer` + `SongsIndex` + `SongsIndexItem`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/Browse.png)
 
 ### Log Out
