@@ -10,9 +10,9 @@
 + `/collection/artists` - saved song's artists
 + `/collection/albums` - saved song's albums
 + `/collection/playlists/new` - create a playlist
-+ `collection/playlists/:playlist_id` - playlist show
-+ `collection/artists/:artist_id` - artist show
-+ `collection/albums/:album_id` - album show
++ `/collection/playlists/:playlist_id` - playlist show
++ `/collection/artists/:artist_id` - artist show
++ `/collection/albums/:album_id` - album show
 + `/search` - search
 
 ---
