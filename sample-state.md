@@ -1,47 +1,80 @@
 ## Audify Sample State
+```javascript
+{
+    entities: {
+        songs: {
+            1: {
+                id: 1,
+                name: "Song Name",
+                album_id: 2,
+                artist_id= album.artist_id
+                song_url: "path"
+            },
+            2: {
+                id: 2,
+                name: "Song Name",
+                album_id: 2,
+                artist_id= album.artist_id
+                song_url: "path"
+            }
+        },
+
+        playlists: {
+            1: {
+                id: 1,
+                name: "Playlist 1",
+                creator_id: 1,
+            }
+        },
+
+        playlist_songs: {
+            1: {
+                id: 1,
+                playlist_id: 1,
+                song_id: 1
+            },
+            2: {
+                id: 2,
+                playlist_id: 1,
+                song_id: 2
+            }
+        },
+
+        playlist_followers: {
+            1: {
+                id: 1,
+                playlist_id: 1,
+                user_id: 3
+            },
+            2: {
+                id: 2,
+                playlist_id: 1,
+                user_id: 5
+            }
+        },
 
 
-    {
-        entities: {
+        errors: {
+            login: ["Incorrect username/password combination"]
+        },
 
-      users: {
-         1: {
-            id: 1,
-            username: "current_user",
-            img_url: "path"
-         }
-      },
+        session: {
+            current_user: {
+                id: 7,
+                username: AlphaUser,
+                img_url: "path",
+                followed_playlists_ids= [1,2,3]
+            }
+        },
 
-      songs: {
-         1 : {
-            id: 1,
-            name: 'Added song 1',
-            artist_id: 1,
-            file_path: 'path'
-         },
-         2 : {
-            id: 2,
-            name: 'Added Song 2',
+        now_playing: {
+            id: 1 //song_id,
+            name: "Song Title",
+            duration= 400, //calculated?
             artist_id: 2,
-            file_path: 'path'
-         }
-      }
-
-      playlists: {
-         1: {
-            id: 1,
-            name: "Playlist 1",
-            creator_id: 1,
-            img_url: "path"
-      }
-      },
-      ui: {
-         loading: true / false
-      },
-      errors: {
-         login: ["Incorrect username/password combination"]
-       },
-           session: { id: 1 }
-    
-       }
+            img_url: "path", //album_art
+            status= [paused, playing]
+        }
     }
+}
+```
