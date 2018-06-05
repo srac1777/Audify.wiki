@@ -61,5 +61,6 @@
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/Browse.png)
 
 ### Log Out
+* `DELETE /api/session`
 ![](https://github.com/srac1777/Audify/blob/master/wiki/wireframes/Log%20out.png)
 
